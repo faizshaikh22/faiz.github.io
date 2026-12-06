@@ -1,0 +1,23 @@
+{{- /* One line per harness: "Name | verdict | reason (markdown)". Verdict is follows, partly, or breaks. */ -}}
+{{- $rows := slice -}}
+{{- range split (trim .Inner " \n") "\n" -}}
+  {{- $cells := split . " | " -}}
+  {{- if ge (len $cells) 3 -}}
+    {{- $rows = $rows | append (dict "name" (trim (index $cells 0) " ") "verdict" (trim (index $cells 1) " ") "reason" (delimit (after 2 $cells) " | ")) -}}
+  {{- end -}}
+{{- end -}}
+<div class="lf-verdicts" role="table" aria-label="How the four harnesses handle this rule">
+  <p class="lf-verdicts-label">Where the four harnesses stand</p>
+  <div class="lf-verdicts-grid">
+    {{- range $rows }}
+    <div class="lf-verdict is-{{ .verdict }}" role="row">
+      <p class="lf-verdict-head" role="cell">
+        <span class="lf-verdict-mark" aria-hidden="true"></span>
+        <span class="lf-verdict-name">{{ .name }}</span>
+        <span class="lf-verdict-word">{{ .verdict }}</span>
+      </p>
+      <p class="lf-verdict-reason" role="cell">{{ .reason | markdownify }}</p>
+    </div>
+    {{- end }}
+  </div>
+</div>

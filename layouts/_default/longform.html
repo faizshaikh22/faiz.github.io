@@ -1,0 +1,68 @@
+{{- /* Long-form reader: sticky chapter sidebar, chapter opener, content, chapter navigation. */ -}}
+{{- define "main" }}
+{{- $all := partial "longform/chapters.html" . }}
+{{- $cur := . }}
+{{- $idx := 0 }}
+{{- range $i, $p := $all }}{{ if eq $p.RelPermalink $cur.RelPermalink }}{{ $idx = $i }}{{ end }}{{ end }}
+{{- $intro := index $all 0 }}
+{{- $isIntro := eq $idx 0 }}
+{{- $short := $intro.Params.shortTitle | default $intro.Title }}
+
+<div class="lf-shell">
+  <aside class="lf-sidebar" aria-label="Chapters">
+    {{- partial "longform/toc.html" (dict "all" $all "idx" $idx "page" . "compact" false) }}
+  </aside>
+
+  <article class="post-single lf-article">
+    <details class="lf-mobile-toc">
+      <summary>
+        <span class="lf-toc-no">{{ .Params.chapterNo }}</span>
+        <span class="lf-mobile-name">{{ .Params.navTitle }}</span>
+        <span class="lf-mobile-count">{{ add $idx 1 }} / {{ len $all }}</span>
+      </summary>
+      <div class="lf-mobile-panel">
+        {{- partial "longform/toc.html" (dict "all" $all "idx" $idx "page" . "compact" true) }}
+      </div>
+    </details>
+
+    <header class="post-header lf-header">
+      {{- if $isIntro }}
+      {{ partial "breadcrumbs.html" . }}
+      <h1 class="post-title entry-hint-parent">{{ .Title }}</h1>
+      {{- with .Description }}<p class="lf-dek">{{ . }}</p>{{ end }}
+      <div class="post-meta">
+        {{- partial "post_meta.html" . -}}&nbsp;·&nbsp;<span>{{ len $all }} chapters</span>
+      </div>
+      {{- else }}
+      <div class="breadcrumbs">
+        <a href="{{ "" | absLangURL }}">Home</a>&nbsp;»&nbsp;<a href="{{ "posts/" | absLangURL }}">Posts</a>&nbsp;»&nbsp;<a href="{{ $intro.RelPermalink }}">{{ $short }}</a>
+      </div>
+      <p class="lf-eyebrow">{{ .Params.eyebrow }}</p>
+      <h1 class="post-title lf-chapter-title">{{ .Params.navTitle }}</h1>
+      {{- with .Description }}<p class="lf-dek">{{ . }}</p>{{ end }}
+      <div class="post-meta"><span>{{ i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime) }}</span></div>
+      {{- end }}
+    </header>
+
+    {{- if $isIntro }}
+    {{ partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" false) }}
+    {{- end }}
+
+    <div class="post-content lf-content">
+      {{- partial "anchored_headings.html" .Content -}}
+    </div>
+
+    {{- partial "longform/nav.html" (dict "all" $all "idx" $idx) }}
+
+    {{- if $isIntro }}
+    <footer class="post-footer">
+      <ul class="post-tags">
+        {{- range (.GetTerms "tags") }}
+        <li><a href="{{ .Permalink }}">{{ .LinkTitle }}</a></li>
+        {{- end }}
+      </ul>
+    </footer>
+    {{- end }}
+  </article>
+</div>
+{{- end }}

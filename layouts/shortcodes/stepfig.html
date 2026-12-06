@@ -1,0 +1,27 @@
+{{- $n := .Get "n" -}}
+{{- $label := .Get "label" | default "Interactive diagram" -}}
+{{- $steps := int (.Get "steps" | default 1) -}}
+{{- $id := .Get "id" | default (printf "stepfig-%d" .Ordinal) -}}
+{{- $marker := "<div class=\"stepfig-captions\">" -}}
+{{- $parts := split .Inner $marker -}}
+{{- $svg := index $parts 0 -}}
+{{- $caps := "" -}}
+{{- if gt (len $parts) 1 }}{{ $caps = printf "%s%s" $marker (index $parts 1) }}{{ end -}}
+<figure class="pc-fig lf-fig stepfig" id="{{ $id }}" data-step="1" data-steps="{{ $steps }}" tabindex="0" aria-label="{{ $label }}. Use the arrow keys to step through.">
+  <div class="pc-fig-stage">
+    {{ $svg | safeHTML }}
+  </div>
+  <div class="lf-step-controls">
+    <button type="button" class="lf-step-btn stepfig-prev" aria-label="Previous step" disabled>←</button>
+    <div class="lf-ticks" role="group" aria-label="Steps">
+      {{- range $i := seq $steps }}
+      <button type="button" class="lf-tick{{ if eq $i 1 }} is-on{{ end }}" data-goto="{{ $i }}" aria-label="Step {{ $i }} of {{ $steps }}"></button>
+      {{- end }}
+    </div>
+    <button type="button" class="lf-step-btn stepfig-next" aria-label="Next step">→</button>
+    {{- with $n }}<span class="lf-fig-no">Fig {{ . }}</span>{{ end }}
+  </div>
+  <figcaption class="lf-cap lf-step-cap" aria-live="polite">
+    {{ $caps | safeHTML }}
+  </figcaption>
+</figure>

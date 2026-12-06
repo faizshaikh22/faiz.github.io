@@ -2,42 +2,49 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Faiz Blog</title>
-    <link>http://localhost:1313/</link>
+    <link>https://faizshaikh.xyz/</link>
     <description>Recent content on Faiz Blog</description>
     <generator>Hugo -- 0.152.2</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 25 Mar 2026 17:03:07 +0530</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 04 Dec 2026 22:00:00 +0530</lastBuildDate>
+    <atom:link href="https://faizshaikh.xyz/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLM Prompt Caching: From Token Mechanics to Agent Harnesses</title>
+      <link>https://faizshaikh.xyz/posts/llm-prompt-caching/</link>
+      <pubDate>Fri, 04 Dec 2026 22:00:00 +0530</pubDate>
+      <guid>https://faizshaikh.xyz/posts/llm-prompt-caching/</guid>
+      <description>How language models reuse prompt state across turns, where prefix caches break in production fleets, and how OpenCode, Codex, pi, and DSH protect or invalidate the cache.</description>
+    </item>
     <item>
       <title>Vaudeville Übermensch</title>
-      <link>http://localhost:1313/posts/vaudeville-ubermensch/</link>
+      <link>https://faizshaikh.xyz/posts/vaudeville-ubermensch/</link>
       <pubDate>Wed, 25 Mar 2026 17:03:07 +0530</pubDate>
-      <guid>http://localhost:1313/posts/vaudeville-ubermensch/</guid>
+      <guid>https://faizshaikh.xyz/posts/vaudeville-ubermensch/</guid>
       <description>&lt;p&gt;While re-reading the chapter - The Devil, Ivan&amp;rsquo;s Nightmare (Book XI - Ivan - Chapter IX - TBK) I came across the below passage, where the Devil recites Ivan&amp;rsquo;s Geological Cataclysm poem back to him:&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;&amp;quot;&amp;hellip; Oh, blind race of men who have no understanding! As soon as men have all of them denied God—and I believe that period, analogous with geological periods, will come to pass—the old conception of the universe will fall of itself without cannibalism, and, what&amp;rsquo;s more, the old morality, and everything will begin anew. Men will unite to take from life all it can give, but only for joy and happiness in the present world. Man will be lifted up with a spirit of divine Titanic pride and the man-god will appear. From hour to hour extending his conquest of nature infinitely by his will and his science, man will feel such lofty joy from hour to hour in doing it that it will make up for all his old dreams of the joys of heaven. Every one will know that he is mortal and will accept death proudly and serenely like a god. His pride will teach him that it&amp;rsquo;s useless for him to repine at life&amp;rsquo;s being a moment, and he will love his brother without need of reward. Love will be sufficient only for a moment of life, but the very consciousness of its momentariness will intensify its fire, which now is dissipated in dreams of eternal love beyond the grave’&amp;hellip; and so on and so on in the same style. Charming!&amp;quot;&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>First Thought</title>
-      <link>http://localhost:1313/thoughts/hello-world/</link>
+      <link>https://faizshaikh.xyz/thoughts/hello-world/</link>
       <pubDate>Fri, 23 Jan 2026 21:30:00 +0530</pubDate>
-      <guid>http://localhost:1313/thoughts/hello-world/</guid>
+      <guid>https://faizshaikh.xyz/thoughts/hello-world/</guid>
       <description>&lt;p&gt;Welcome traveller, have you found a home or the truth? That there are only places you can rest.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tome Forge</title>
-      <link>http://localhost:1313/posts/tome-forge/</link>
+      <link>https://faizshaikh.xyz/posts/tome-forge/</link>
       <pubDate>Sun, 16 Nov 2025 21:37:03 +0530</pubDate>
-      <guid>http://localhost:1313/posts/tome-forge/</guid>
+      <guid>https://faizshaikh.xyz/posts/tome-forge/</guid>
       <description>&lt;h1 id=&#34;tome-forge-teaching-llms-to-think-like-philosophers&#34;&gt;Tome Forge: Teaching LLMs to Think Like Philosophers&lt;/h1&gt;
-&lt;h2 id=&#34;the-problem-and-how-i-tripped-over-it&#34;&gt;The problem (and how I tripped over it)&lt;/h2&gt;
-&lt;p&gt;I thought I had a clever prompt. Tell a model to roleplay as Nietzsche, then poke it with a softball: Thucydides or Plato?&lt;/p&gt;
-&lt;p&gt;If you&amp;rsquo;ve read even a little Nietzsche, you can answer before you finish the question. He loathed Plato. He called him a coward. In his own words: &lt;em&gt;&amp;ldquo;My recreation, my preference, my cure from all Platonism has always been Thucydides&amp;hellip; Courage in the face of reality distinguishes a man like Thucydides from Plato: Plato is a coward before reality, consequently he flees into the ideal.&amp;rdquo;&lt;/em&gt;&lt;/p&gt;</description>
+&lt;h2 id=&#34;the-problem&#34;&gt;The problem&lt;/h2&gt;
+&lt;p&gt;I thought I had a clever prompt. I told a model to roleplay as Nietzsche. Then I gave it a simple question: Thucydides or Plato?&lt;/p&gt;
+&lt;p&gt;If you have read even a little Nietzsche, you know the answer before the question ends. He loathed Plato. He called him a coward. In his own words: &lt;em&gt;&amp;ldquo;My recreation, my preference, my cure from all Platonism has always been Thucydides&amp;hellip; Courage in the face of reality distinguishes a man like Thucydides from Plato: Plato is a coward before reality, consequently he flees into the ideal.&amp;rdquo;&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Red Wheelbarrow</title>
-      <link>http://localhost:1313/posts/red-wheelbarrow/</link>
+      <link>https://faizshaikh.xyz/posts/red-wheelbarrow/</link>
       <pubDate>Sat, 25 Oct 2025 22:10:03 +0530</pubDate>
-      <guid>http://localhost:1313/posts/red-wheelbarrow/</guid>
+      <guid>https://faizshaikh.xyz/posts/red-wheelbarrow/</guid>
       <description>&lt;p&gt;&lt;em&gt;by William Carlos Williams&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;so much depends&lt;br&gt;
 upon&lt;/p&gt;

@@ -1,0 +1,2 @@
+{{- $longform := resources.Get "js/longform.js" | minify | fingerprint -}}
+<script defer src="{{ $longform.RelPermalink }}" integrity="{{ $longform.Data.Integrity }}"></script>

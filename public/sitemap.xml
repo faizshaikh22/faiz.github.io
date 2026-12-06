@@ -2,76 +2,172 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/tags/brothers-karamazov/</loc>
+    <loc>https://faizshaikh.xyz/tags/agents/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/kv-cache/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/llm/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/prompt-caching/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/systems/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/brothers-karamazov/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/dostoevsky/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/dostoevsky/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/ivan-karamazov/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/ivan-karamazov/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/literary-analysis/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/literary-analysis/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/nietzsche/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/nietzsche/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/philosophy/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/philosophy/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/%C3%BCbermensch/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/vaudeville-ubermensch/</loc>
     <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/%C3%BCbermensch/</loc>
-    <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/vaudeville-ubermensch/</loc>
-    <lastmod>2026-03-25T17:03:07+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/thoughts/hello-world/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/thoughts/hello-world/</loc>
     <lastmod>2026-01-23T21:30:00+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/thoughts/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/thoughts/</loc>
     <lastmod>2026-01-23T21:30:00+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/ai/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/ai/</loc>
     <lastmod>2025-11-16T21:37:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/data-engineering/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/data-engineering/</loc>
     <lastmod>2025-11-16T21:37:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/fine-tuning/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/fine-tuning/</loc>
     <lastmod>2025-11-16T21:37:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/llm/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/tome-forge/</loc>
     <lastmod>2025-11-16T21:37:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/tome-forge/</loc>
-    <lastmod>2025-11-16T21:37:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/imagism/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/imagism/</loc>
     <lastmod>2025-10-25T22:10:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/poetry/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/poetry/</loc>
     <lastmod>2025-10-25T22:10:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/red-wheelbarrow/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/red-wheelbarrow/</loc>
     <lastmod>2025-10-25T22:10:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/william-carlos-williams/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/tags/william-carlos-williams/</loc>
     <lastmod>2025-10-25T22:10:03+05:30</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/archives/</loc>
-  </url><url>
-    <loc>http://localhost:1313/categories/</loc>
-  </url><url>
-    <loc>http://localhost:1313/search/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/archives/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/categories/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/search/</loc>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/reading-a-prompt/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/kv-cache/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/prefix-caching/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/serving-fleet/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/provider-layer/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-1-fixed-start/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-2-fixed-tools/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-3-fixed-settings/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-4-only-append/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-5-routing/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-6-keep-warm/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/rule-7-trim/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
+  </url>
+  <url>
+    <loc>https://faizshaikh.xyz/posts/llm-prompt-caching/scorecard/</loc>
+    <lastmod>2026-12-04T22:00:00+05:30</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,9 @@
+{{- $q := .Get "q" -}}
+<aside class="lf-question" aria-label="Question">
+  <p class="lf-q-label">Question</p>
+  <p class="lf-q-text">{{ $q | safeHTML }}</p>
+  <details class="lf-answer">
+    <summary>Show answer</summary>
+    <p class="lf-a-text">{{ trim .Inner " \n" | safeHTML }}</p>
+  </details>
+</aside>

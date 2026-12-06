@@ -1,0 +1,5 @@
+{{- $title := trim .Inner " \n" -}}
+<div class="lf-opener">
+  <p class="lf-eyebrow">{{ .Get "eyebrow" }}</p>
+  <h2 class="lf-opener-title" id="{{ $title | anchorize }}">{{ $title }}</h2>
+</div>

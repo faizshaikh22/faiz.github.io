@@ -1,0 +1,9 @@
+{{- /* Collect level-3 headings from a Fragments heading tree. */ -}}
+{{- $out := slice -}}
+{{- range . -}}
+  {{- if eq .Level 3 }}{{ $out = $out | append (dict "id" .ID "title" (.Title | plainify)) }}{{ end -}}
+  {{- with .Headings -}}
+    {{- range (partial "longform/headings.html" .) }}{{ $out = $out | append . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

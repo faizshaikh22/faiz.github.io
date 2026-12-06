@@ -1,0 +1,35 @@
+{{- $all := .all -}}
+{{- $idx := .idx -}}
+{{- $page := .page -}}
+{{- $compact := .compact -}}
+{{- $intro := index $all 0 -}}
+{{- $parts := dict "1" "How an LLM reuses a prompt" "2" "How harnesses keep the cache" -}}
+<nav class="lf-toc{{ if $compact }} lf-toc-compact{{ end }}">
+  {{- if not $compact }}
+  <a class="lf-toc-title" href="{{ $intro.RelPermalink }}">{{ $intro.Params.shortTitle | default $intro.Title }}</a>
+  {{- end }}
+  {{- range $part := slice 1 2 }}
+  <p class="lf-toc-part"><span>Part {{ $part }}</span> {{ index $parts (string $part) }}</p>
+  <ol class="lf-toc-list">
+    {{- range $i, $p := $all }}
+    {{- if eq (int $p.Params.part) $part }}
+    {{- $current := eq $i $idx }}
+    <li class="lf-toc-item{{ if $current }} is-current{{ end }}">
+      <a href="{{ $p.RelPermalink }}"{{ if $current }} aria-current="page"{{ end }}>
+        <span class="lf-toc-no">{{ $p.Params.chapterNo }}</span><span class="lf-toc-name">{{ $p.Params.navTitle }}</span>
+      </a>
+      {{- if and $current (not $compact) }}
+      {{- with partial "longform/headings.html" $page.Fragments.Headings }}
+      <ol class="lf-toc-sub">
+        {{- range . }}
+        <li><a href="#{{ .id }}" data-lf-spy="{{ .id }}">{{ .title }}</a></li>
+        {{- end }}
+      </ol>
+      {{- end }}
+      {{- end }}
+    </li>
+    {{- end }}
+    {{- end }}
+  </ol>
+  {{- end }}
+</nav>

@@ -1,0 +1,8 @@
+{{- /* Ordered pages of a long-form post: the opening page, then its chapter section by weight. */ -}}
+{{- $intro := . -}}
+{{- with .Params.introPage }}{{ $intro = site.GetPage . }}{{ end -}}
+{{- $all := slice $intro -}}
+{{- with site.GetPage $intro.Params.chapterSection -}}
+  {{- range .RegularPages.ByWeight }}{{ $all = $all | append . }}{{ end -}}
+{{- end -}}
+{{- return $all -}}

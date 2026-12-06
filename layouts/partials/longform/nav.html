@@ -1,0 +1,27 @@
+{{- $all := .all -}}
+{{- $idx := .idx -}}
+<nav class="lf-nav" aria-label="Chapter navigation">
+  {{- if gt $idx 0 }}
+  {{- $prev := index $all (sub $idx 1) }}
+  <a class="lf-nav-prev" href="{{ $prev.RelPermalink }}" rel="prev">
+    <span class="lf-nav-label">← Previous</span>
+    <span class="lf-nav-title">{{ with $prev.Params.chapterNo }}<span class="lf-toc-no">{{ . }}</span>{{ end }}{{ $prev.Params.navTitle }}</span>
+  </a>
+  {{- else }}
+  <span class="lf-nav-spacer"></span>
+  {{- end }}
+
+  {{- if lt (add $idx 1) (len $all) }}
+  {{- $next := index $all (add $idx 1) }}
+  <a class="lf-nav-next" href="{{ $next.RelPermalink }}" rel="next">
+    <span class="lf-nav-label">Next · {{ $next.Params.eyebrow }} →</span>
+    <span class="lf-nav-title">{{ $next.Params.navTitle }}</span>
+    {{- with $next.Description }}<span class="lf-nav-dek">{{ . }}</span>{{ end }}
+  </a>
+  {{- else }}
+  <a class="lf-nav-next" href="{{ (index $all 0).RelPermalink }}">
+    <span class="lf-nav-label">End of the post ↑</span>
+    <span class="lf-nav-title">Back to the start</span>
+  </a>
+  {{- end }}
+</nav>

@@ -1,0 +1,13 @@
+{{- $n := .Get "n" -}}
+{{- $cap := .Get "caption" -}}
+<figure class="pc-fig lf-fig">
+  <div class="pc-fig-stage">
+    {{ .Inner | safeHTML }}
+  </div>
+  {{- if or $n $cap }}
+  <figcaption class="lf-cap">
+    {{- with $n }}<span class="lf-fig-no">Fig {{ . }}</span>{{ end }}
+    {{- with $cap }}<span class="lf-cap-text">{{ . | markdownify }}</span>{{ end -}}
+  </figcaption>
+  {{- end }}
+</figure>
